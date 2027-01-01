@@ -20,6 +20,8 @@ The project uses a sample dataset containing 500 hospital records.
 - Excel Dataset
 - SQL Queries
 - Power BI Dashboard
+- [Literature Review PDF](./Hospital_Data_Analysis_Literature_Review_FirstPage_Fixed.pdf)
+- [System Analysis PDF](./Hospital_Data_Analysis_System_Analysis_Final.pdf)
 
 ## Key Analysis
 - Total Patients
