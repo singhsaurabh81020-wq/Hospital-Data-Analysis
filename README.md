@@ -17,9 +17,9 @@ To analyse hospital records, understand patient distribution, study billing patt
 The project uses a sample dataset containing 500 hospital records.
 
 ## Project Files
-- Excel Dataset
-- SQL Queries
-- Power BI Dashboard
+- [Excel Dataset](./Hospital_Healthcare_Data_Analysis.xlsx)
+- [SQL Queries](./Hospital_Data.sql)
+- [Power BI Dashboard](./HOSPITAL_MANAGEMENT_DASHBOARD.pbix)
 - [Literature Review PDF](./Hospital_Data_Analysis_Literature_Review_FirstPage_Fixed.pdf)
 - [System Analysis PDF](./Hospital_Data_Analysis_System_Analysis_Final.pdf)
 
